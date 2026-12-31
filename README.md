@@ -1,5 +1,7 @@
 # Marketplace Experimentation Intelligence
 
+**Explore online:** [Intelligence Hub](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/studio.html)
+
 **Would a dispatch change be worth testing more widely if it increased both orders and late deliveries?** This independent, fully synthetic marketplace study uses a randomized switchback to examine that trade-off. It is not affiliated with an employer, and none of its figures are production or customer results.
 
 ![Paired estimates and 95% intervals: conversion gained 2.23 percentage points while late orders per arrival rose 0.39 points. The upper service-risk limit exceeds the permitted margin.](assets/findings.png)
