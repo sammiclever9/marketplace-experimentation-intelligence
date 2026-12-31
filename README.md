@@ -9,6 +9,18 @@
 ### Try the project
 Download the repository ZIP from **Code → Download ZIP** and extract it. Open **[Intelligence Hub](web/index.html)** for the two-minute decision brief, or **[Launch Studio](web/studio.html)** to change the metric, washout and zone type. On GitHub these relative links display source; the extracted pages run in any modern browser without a server, login, tracking or internet connection. **[Study protocol](docs/protocol.md) · [Data contract & BI guide](docs/data-contract.md) · [20-minute teaching lab](docs/teaching-lab.md)**
 
+## V1.1: Plan the next experiment
+
+**[Open the interactive design planner](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/planner.html)** or open [the offline copy](web/planner.html) after downloading the repository. Choose the number of independent zone-day pairs, a true conversion change, a true late-order change and a variability setting. The planner asks how often a future synthetic trial would establish **both** benefit and acceptable service risk. It does not reconsider the V1 decision.
+
+![Joint gate clearance rises more slowly under stress. At +1.50 pp conversion and +0.15 pp late orders, 480 pairs clear the reference planning screen, while even 640 do not clear it under stress.](assets/design-assurance.png)
+
+At **+1.50 pp conversion** and **+0.15 pp late orders per arrival**, the reference model clears both gates in **33.64%** of trials with 160 pairs. At 480 pairs it clears them in **86.18%** (pointwise 95% Monte Carlo interval: 85.20% to 87.11%). This is the first tested size whose lower simulation bound reaches the 80% planning screen. In the stress case, even 640 pairs yield only **68.52%**. These results assume independent pairs and the chosen synthetic noise distribution, not a universal minimum sample size.
+
+A larger trial is not a fix for a harmful policy. With 640 reference pairs, +1.50 pp conversion and a true +0.50 pp late-order increase, **0 of 5,000** simulated trials cleared both gates. The upper Monte Carlo bound is still about 0.08%, not zero risk.
+
+[Method and interview Q&A](docs/planner-protocol.md) · [All 224 scenarios](results/planner/scenarios.csv) · [160 paired input contrasts](results/planner/pair_bank.csv) · [Replicate audit excerpt](results/planner/audit_draws.csv) · [Release history](CHANGELOG.md)
+
 ## Decision and evidence
 
 | Stabilized B minus A | Estimate | 95% paired interval | Gate |
@@ -45,14 +57,17 @@ Python 3.12; the exact library versions used are in `requirements.txt`. The data
 ```bash
 python -m pip install -r requirements.txt
 python run.py
+python run_planner.py
 python -m unittest discover -s tests -v
 ```
 
-The entry point overwrites only the generated CSV, JSON, chart, HTML and checksum files listed in `results/SHA256SUMS.txt`. The chart's byte checksum can vary with rendering libraries/fonts; compare numeric outputs first. Data seed 27183; assignment seed 4487; permutation seed 8291; calibration seed 13731. Tests cover one assignment per pair, exposure mapping, fixed eligibility, counts, exact toy expectations, permutation boundaries and calibration.
+The original study entry point overwrites only the generated CSV, JSON, chart, HTML and checksum files listed in `results/SHA256SUMS.txt`. The chart's byte checksum can vary with rendering libraries/fonts; compare numeric outputs first. Data seed 27183; assignment seed 4487; permutation seed 8291; calibration seed 13731. Tests cover one assignment per pair, exposure mapping, fixed eligibility, counts, exact toy expectations, permutation boundaries and calibration.
 
 | Location | Contents |
 |---|---|
 | `src/experiment.py` | Potential outcomes, paired allocation, exposure history, estimators, randomization test and calibration |
+| `src/planner.py`, `src/planner_web.py` | Prospective paired simulator and self-contained design planner |
+| `results/planner/` | Scenario counts, joint simulation intervals, paired inputs, audit excerpt and checksums |
 | `src/publish.py` | Generates the two offline exhibits and PNG from the numerical results |
 | `data/synthetic_zone_bins.csv` | 1,280 zone-shift-bin facts, including current and preceding policy |
 | `results/` | Full-precision outputs, 160 pair differences, 18 explorer cells, calibration, checksums |
