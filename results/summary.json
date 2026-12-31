@@ -1,0 +1,268 @@
+{
+  "synthetic": true,
+  "study": "Dispatch switchback | synthetic marketplace",
+  "bins": 1280,
+  "arrivals": 325019,
+  "retained_arrivals": 250598,
+  "primary": {
+    "metric": "orders",
+    "wash": 30,
+    "group": "All",
+    "estimate": 2.226000383037629,
+    "lo": 1.3103304837528906,
+    "hi": 3.1416702823223677,
+    "se": 0.4636312178045397,
+    "pairs": 160,
+    "sharp_null_p": 5e-05
+  },
+  "guardrail": {
+    "metric": "late_orders",
+    "wash": 30,
+    "group": "All",
+    "estimate": 0.39096931232853027,
+    "lo": 0.16585690044679047,
+    "hi": 0.6160817242102701,
+    "se": 0.11398118661012502,
+    "pairs": 160
+  },
+  "naive": {
+    "estimate": 2.2215891769875262,
+    "lo": 1.8328670594947107,
+    "hi": 2.6103112944803417,
+    "se": 0.19832761096572213
+  },
+  "explorer": [
+    {
+      "metric": "orders",
+      "wash": 0,
+      "group": "All",
+      "estimate": 2.0151610973478227,
+      "lo": 1.1148461622753472,
+      "hi": 2.9154760324202984,
+      "se": 0.45585653747199023,
+      "pairs": 160
+    },
+    {
+      "metric": "orders",
+      "wash": 0,
+      "group": "Balanced",
+      "estimate": 1.583148062926457,
+      "lo": 0.31438101656242234,
+      "hi": 2.8519151092904913,
+      "se": 0.6374271709199621,
+      "pairs": 80
+    },
+    {
+      "metric": "orders",
+      "wash": 0,
+      "group": "Tight",
+      "estimate": 2.447174131769189,
+      "lo": 1.1488828143507093,
+      "hi": 3.7454654491876687,
+      "se": 0.652260132278504,
+      "pairs": 80
+    },
+    {
+      "metric": "orders",
+      "wash": 30,
+      "group": "All",
+      "estimate": 2.226000383037629,
+      "lo": 1.3103304837528906,
+      "hi": 3.1416702823223677,
+      "se": 0.4636312178045397,
+      "pairs": 160
+    },
+    {
+      "metric": "orders",
+      "wash": 30,
+      "group": "Balanced",
+      "estimate": 1.6068195410419104,
+      "lo": 0.3530175353183098,
+      "hi": 2.860621546765511,
+      "se": 0.6299087509346143,
+      "pairs": 80
+    },
+    {
+      "metric": "orders",
+      "wash": 30,
+      "group": "Tight",
+      "estimate": 2.8451812250333477,
+      "lo": 1.4970034181346539,
+      "hi": 4.193359031932042,
+      "se": 0.6773230498153594,
+      "pairs": 80
+    },
+    {
+      "metric": "orders",
+      "wash": 60,
+      "group": "All",
+      "estimate": 2.2106979701198965,
+      "lo": 1.2605027344772735,
+      "hi": 3.1608932057625196,
+      "se": 0.4811124342922947,
+      "pairs": 160
+    },
+    {
+      "metric": "orders",
+      "wash": 60,
+      "group": "Balanced",
+      "estimate": 1.6616436206195164,
+      "lo": 0.3449959453693465,
+      "hi": 2.9782912958696866,
+      "se": 0.6614823462968933,
+      "pairs": 80
+    },
+    {
+      "metric": "orders",
+      "wash": 60,
+      "group": "Tight",
+      "estimate": 2.7597523196202767,
+      "lo": 1.3713567725709357,
+      "hi": 4.148147866669618,
+      "se": 0.6975283983058385,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 0,
+      "group": "All",
+      "estimate": 0.38270741889326737,
+      "lo": 0.172239653548479,
+      "hi": 0.5931751842380557,
+      "se": 0.10656616148639045,
+      "pairs": 160
+    },
+    {
+      "metric": "late_orders",
+      "wash": 0,
+      "group": "Balanced",
+      "estimate": 0.06813492235992472,
+      "lo": -0.21066098783851664,
+      "hi": 0.3469308325583661,
+      "se": 0.1400667591510405,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 0,
+      "group": "Tight",
+      "estimate": 0.69727991542661,
+      "lo": 0.3915725455214537,
+      "hi": 1.0029872853317663,
+      "se": 0.15358704695748787,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 30,
+      "group": "All",
+      "estimate": 0.39096931232853027,
+      "lo": 0.16585690044679047,
+      "hi": 0.6160817242102701,
+      "se": 0.11398118661012502,
+      "pairs": 160
+    },
+    {
+      "metric": "late_orders",
+      "wash": 30,
+      "group": "Balanced",
+      "estimate": 0.0496383641000109,
+      "lo": -0.24989000099339717,
+      "hi": 0.34916672919341896,
+      "se": 0.15048272172493968,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 30,
+      "group": "Tight",
+      "estimate": 0.7323002605570496,
+      "lo": 0.4070509603891811,
+      "hi": 1.057549560724918,
+      "se": 0.16340489126340133,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 60,
+      "group": "All",
+      "estimate": 0.41013030715766385,
+      "lo": 0.15142262946271473,
+      "hi": 0.6688379848526129,
+      "se": 0.13099148040007297,
+      "pairs": 160
+    },
+    {
+      "metric": "late_orders",
+      "wash": 60,
+      "group": "Balanced",
+      "estimate": 0.051515934307278834,
+      "lo": -0.3107419484881618,
+      "hi": 0.4137738171027195,
+      "se": 0.1819979625381123,
+      "pairs": 80
+    },
+    {
+      "metric": "late_orders",
+      "wash": 60,
+      "group": "Tight",
+      "estimate": 0.7687446800080489,
+      "lo": 0.40886154837603084,
+      "hi": 1.128627811640067,
+      "se": 0.18080489016121115,
+      "pairs": 80
+    }
+  ],
+  "interaction": {
+    "estimate": 1.2383616839914373,
+    "lo": -0.5885940624388903,
+    "hi": 3.065317430421765
+  },
+  "calibration": [
+    {
+      "scenario": "sharp_null",
+      "method": "paired",
+      "rerandomizations": 5000,
+      "equal_shift_truth_pp": 0.0,
+      "mean_estimate_pp": -0.007929742817397356,
+      "coverage": 0.9536,
+      "rejection_at_zero": 0.0464,
+      "rejection_mcse": 0.0029747954551531774,
+      "coverage_mcse": 0.0029747954551531774
+    },
+    {
+      "scenario": "sharp_null",
+      "method": "pooled_Wald",
+      "rerandomizations": 5000,
+      "equal_shift_truth_pp": 0.0,
+      "mean_estimate_pp": -0.009388480126597726,
+      "coverage": 0.5986,
+      "rejection_at_zero": 0.4014,
+      "rejection_mcse": 0.006932215230357464,
+      "coverage_mcse": 0.006932215230357464
+    },
+    {
+      "scenario": "simulated_alternative",
+      "method": "paired",
+      "rerandomizations": 5000,
+      "equal_shift_truth_pp": 1.6294266974661835,
+      "mean_estimate_pp": 1.621431276637028,
+      "coverage": 0.9552,
+      "rejection_at_zero": 0.9392,
+      "rejection_mcse": 0.003379448475713159,
+      "coverage_mcse": 0.0029255071355236842
+    },
+    {
+      "scenario": "simulated_alternative",
+      "method": "pooled_Wald",
+      "rerandomizations": 5000,
+      "equal_shift_truth_pp": null,
+      "mean_estimate_pp": 1.6961785912336447,
+      "coverage": null,
+      "rejection_at_zero": 0.999,
+      "rejection_mcse": 0.0004469899327725404,
+      "coverage_mcse": null
+    }
+  ],
+  "gate": "Hold expansion"
+}
