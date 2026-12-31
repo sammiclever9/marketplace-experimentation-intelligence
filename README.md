@@ -54,7 +54,7 @@ The entry point overwrites only the generated CSV, JSON, chart, HTML and checksu
 |---|---|
 | `src/experiment.py` | Potential outcomes, paired allocation, exposure history, estimators, randomization test and calibration |
 | `src/publish.py` | Generates the two offline exhibits and PNG from the numerical results |
-| `data/synthetic_zone_bins.csv` | 1,280 zone–shift–bin facts, including current and preceding policy |
+| `data/synthetic_zone_bins.csv` | 1,280 zone-shift-bin facts, including current and preceding policy |
 | `results/` | Full-precision outputs, 160 pair differences, 18 explorer cells, calibration, checksums |
 | `docs/` | Protocol, data dictionary, Power BI import notes and teaching activity |
 
